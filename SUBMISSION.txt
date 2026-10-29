@@ -1,0 +1,14 @@
+Project title
+Split Signal: The Last Transmission
+
+Project description
+A cooperative browser game for 2–6 players. After a crash strands the research vessel Meridian, the crew must restore power, life support, ship communications, and a rescue data link before sending a MAYDAY. Engineering and Flight receive different station keys, so players must communicate through built-in suit radio. Combine private trace fragments to choose each next station. Wrong keys and routes drain hull integrity and build connection strain; a second mistake before repair knocks the latest restored system offline. Join by room code; no login or install required.
+
+Project cover image
+cover.svg
+
+Project link / URL
+Pending private GitHub repository, Render deployment, and public two-device verification. Railway currently has new registrations paused. Deployment profile and free-tier limitations are in DEPLOYMENT.md.
+
+Contest deadline
+October 30, 2026 at 11:59 PM Pacific Time

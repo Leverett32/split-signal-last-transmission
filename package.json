@@ -1,0 +1,8 @@
+{
+  "name": "split-signal-last-transmission",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A synchronized browser puzzle for 2–6 players.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Split Signal: The Last Transmission</title>
+  <desc id="desc">A quiet star map with an interrupted radio signal, inviting a crew to restore a shared transmission.</desc>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#ccf36a" stop-opacity=".25"/><stop offset="1" stop-color="#ccf36a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#41504e" stroke-opacity=".35" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#10161b"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="850" cy="315" r="340" fill="url(#glow)"/>
+  <g fill="none" stroke="#ccf36a" stroke-opacity=".65" stroke-width="2">
+    <path d="M645 177 793 235 910 168M645 177 702 313 793 235 857 374 910 168M702 313 577 423 744 473 857 374 970 468"/>
+    <path d="M910 168 1007 246" stroke-dasharray="5 10" opacity=".55"/>
+    <path d="M857 374 970 468" stroke-dasharray="4 11" opacity=".5"/>
+  </g>
+  <g fill="#10161b" stroke="#ccf36a" stroke-width="3">
+    <circle cx="645" cy="177" r="8"/><circle cx="793" cy="235" r="8"/><circle cx="910" cy="168" r="8"/><circle cx="702" cy="313" r="8"/><circle cx="857" cy="374" r="8"/><circle cx="577" cy="423" r="8"/><circle cx="744" cy="473" r="8"/>
+  </g>
+  <circle cx="970" cy="468" r="30" fill="#182127" stroke="#ccf36a" stroke-dasharray="4 7" stroke-width="2"/>
+  <text x="970" y="477" fill="#ccf36a" font-family="monospace" font-size="24" text-anchor="middle">?</text>
+  <path d="M70 74H1130" stroke="#344148"/>
+  <text x="72" y="57" fill="#a0ada9" font-family="monospace" font-size="13" letter-spacing="4">DISTRESS FREQUENCY · 07:43 UTC</text>
+  <text x="72" y="250" fill="#f0f1e7" font-family="Arial,sans-serif" font-weight="700" font-size="76" letter-spacing="-4">SPLIT SIGNAL</text>
+  <text x="76" y="313" fill="#ccf36a" font-family="Georgia,serif" font-style="italic" font-size="41">The Last Transmission</text>
+  <path d="M76 357H421" stroke="#ccf36a" stroke-opacity=".55"/>
+  <text x="76" y="402" fill="#a0ada9" font-family="Arial,sans-serif" font-size="19">Six fragments. One fading signal.</text>
+  <text x="76" y="433" fill="#a0ada9" font-family="Arial,sans-serif" font-size="19">Only together can the crew bring it home.</text>
+  <text x="76" y="560" fill="#74817f" font-family="monospace" font-size="12" letter-spacing="3">COOPERATIVE PUZZLE · 2–6 OPERATORS · NO INSTALL</text>
+</svg>
